@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudySystem | سيستم المذاكرة والمراجعة – 5 أسابيع</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>📚 نظام المذاكرة والمراجعة الذكي (5 أسابيع)</h1>
+      <p>أولى إعدادي • البداية: السبت 5 ديسمبر 2026 ← حتى الامتحانات</p>
+    </div>
+    <div class="top-actions">
+      <div class="ai-pill" id="ai-pill">
+        <span class="dot off" id="ai-dot"></span>
+        <span id="ai-label">فحص الـ AI المحلي...</span>
+      </div>
+      <button class="btn btn-sm btn-outline" id="ai-toggle-btn" onclick="toggleAI()">تشغيل الـ AI</button>
+    </div>
+  </header>
+
+  <nav class="nav-tabs">
+    <button class="tab-btn active" data-tab="today" onclick="switchTab('today')">📅 اليوم والـ 5 أسابيع</button>
+    <button class="tab-btn" data-tab="subjects" onclick="switchTab('subjects')">📚 المواد والدروس (فيديو + كتاب)</button>
+    <button class="tab-btn" data-tab="quizzes" onclick="switchTab('quizzes')">🧩 الكويزات وبنك أخطائي</button>
+    <button class="tab-btn" data-tab="ai" onclick="switchTab('ai')">🤖 استوديو الذكاء الاصطناعي</button>
+    <button class="tab-btn" data-tab="manage" onclick="switchTab('manage')">⚙️ الألماني واستيراد الفيديوهات</button>
+  </nav>
+
+  <main class="container" id="main-content">
+    <div class="card">جاري تحميل بيانات المنهج والجدول...</div>
+  </main>
+
+  <div id="quiz-modal" class="modal-backdrop hidden">
+    <div class="modal-card" id="quiz-modal-body"></div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
